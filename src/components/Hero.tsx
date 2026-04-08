@@ -170,7 +170,7 @@ export default function Hero() {
                   className="w-full h-full bg-cover bg-center bg-[#1a1a1a] flex items-center justify-center"
                   style={{
                     backgroundImage:
-                      "url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80')",
+                      "url('/images/aaa.jpeg')",
                   }}
                 >
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/60 to-transparent" />
